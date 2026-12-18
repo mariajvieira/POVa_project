@@ -16,3 +16,6 @@ A two-stage Automatic License Plate Recognition (ALPR) system developed for the 
 * **Maria Vieira (288931)** — Detection
 * **Cláudia Faria (288936)** — CNN+CTC Baseline & Preprocessing
 * **Vasco Costa (295025)** — TrOCR Recognizer & Error Analysis
+
+## Results
+All the outputs of the notebooks can be seen the team's [Google Drive folder](https://drive.google.com/drive/folders/1NwgjSc9VFBS3nRCFwjYvHpxHCF_gl_z-?usp=sharing)
