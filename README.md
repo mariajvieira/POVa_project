@@ -18,10 +18,10 @@ We use the **[RodoSol-ALPR](https://github.com/raysonlaroca/rodosol-alpr-dataset
 
 | Evaluation | Validation accuracy | Validation CER | Test accuracy | Test CER |
 | --- | ---: | ---: | ---: | ---: |
-| Ground-truth rectified crops | 92.30% | 1.46% | 93.24% | 1.38% |
-| End-to-end | 90.475% | 1.975% | **91.36%** | **1.87%** |
+| Ground-truth rectified crops | 92.30% | 1.46% | 93.34% | 1.36% |
+| End-to-end | 90.65% | 1.94% | **91.38%** | **1.85%** |
 
-The end-to-end test result includes all 8,000 test images (7,309 exact matches).
+The end-to-end test result includes all 8,000 test images (7,310 exact matches and 7,988 usable crops).
 
 ### Preprocessing experiments
 
